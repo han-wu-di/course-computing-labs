@@ -1,0 +1,7 @@
+simulation_time,four_bcd_digits
+20ns,0000
+5us,0001
+95us,0010
+585us,0059
+595us,0100
+595010ns,0000
